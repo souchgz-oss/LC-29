@@ -1,0 +1,268 @@
+[
+ {
+  "N": 2,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 0.096,
+  "iter": 4,
+  "conj": 7,
+  "atomos": 15,
+  "verificado": true
+ },
+ {
+  "N": 2,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 0.427,
+  "iter": 7,
+  "conj": 1,
+  "atomos": 14,
+  "verificado": true
+ },
+ {
+  "N": 2,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 0.045,
+  "iter": 5,
+  "conj": 4,
+  "atomos": 8,
+  "verificado": true
+ },
+ {
+  "N": 3,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 0.157,
+  "iter": 3,
+  "conj": 13,
+  "atomos": 27,
+  "verificado": true
+ },
+ {
+  "N": 3,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 1.51,
+  "iter": 10,
+  "conj": 1,
+  "atomos": 104,
+  "verificado": true
+ },
+ {
+  "N": 3,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 0.185,
+  "iter": 5,
+  "conj": 12,
+  "atomos": 24,
+  "verificado": true
+ },
+ {
+  "N": 4,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 0.657,
+  "iter": 5,
+  "conj": 23,
+  "atomos": 47,
+  "verificado": true
+ },
+ {
+  "N": 4,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 4.041,
+  "iter": 11,
+  "conj": 1,
+  "atomos": 218,
+  "verificado": true
+ },
+ {
+  "N": 4,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 0.364,
+  "iter": 7,
+  "conj": 24,
+  "atomos": 48,
+  "verificado": true
+ },
+ {
+  "N": 5,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 1.788,
+  "iter": 6,
+  "conj": 41,
+  "atomos": 89,
+  "verificado": true
+ },
+ {
+  "N": 5,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 5.296,
+  "iter": 10,
+  "conj": 1,
+  "atomos": 238,
+  "verificado": true
+ },
+ {
+  "N": 5,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 1.434,
+  "iter": 8,
+  "conj": 40,
+  "atomos": 80,
+  "verificado": true
+ },
+ {
+  "N": 6,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 1.98,
+  "iter": 7,
+  "conj": 44,
+  "atomos": 90,
+  "verificado": true
+ },
+ {
+  "N": 6,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 6.377,
+  "iter": 10,
+  "conj": 1,
+  "atomos": 382,
+  "verificado": true
+ },
+ {
+  "N": 6,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 3.436,
+  "iter": 9,
+  "conj": 60,
+  "atomos": 120,
+  "verificado": true
+ },
+ {
+  "N": 7,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 4.251,
+  "iter": 7,
+  "conj": 67,
+  "atomos": 139,
+  "verificado": true
+ },
+ {
+  "N": 7,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 14.549,
+  "iter": 13,
+  "conj": 1,
+  "atomos": 610,
+  "verificado": true
+ },
+ {
+  "N": 7,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 4.47,
+  "iter": 10,
+  "conj": 84,
+  "atomos": 168,
+  "verificado": true
+ },
+ {
+  "N": 8,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 9.644,
+  "iter": 8,
+  "conj": 96,
+  "atomos": 204,
+  "verificado": true
+ },
+ {
+  "N": 8,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 30.754,
+  "iter": 14,
+  "conj": 1,
+  "atomos": 937,
+  "verificado": true
+ },
+ {
+  "N": 8,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 9.416,
+  "iter": 11,
+  "conj": 112,
+  "atomos": 224,
+  "verificado": true
+ },
+ {
+  "N": 10,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 19.443,
+  "iter": 11,
+  "conj": 114,
+  "atomos": 234,
+  "verificado": true
+ },
+ {
+  "N": 10,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": 54.181,
+  "iter": 15,
+  "conj": 1,
+  "atomos": 2002,
+  "verificado": true
+ },
+ {
+  "N": 10,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 25.938,
+  "iter": 13,
+  "conj": 180,
+  "atomos": 360,
+  "verificado": true
+ },
+ {
+  "N": 12,
+  "modo": "int",
+  "algoritmo": "PDR",
+  "tiempo": 48.158,
+  "iter": 13,
+  "conj": 194,
+  "atomos": 395,
+  "verificado": true
+ },
+ {
+  "N": 12,
+  "modo": "int",
+  "algoritmo": "Interpolantes",
+  "tiempo": null
+ },
+ {
+  "N": 12,
+  "modo": "int",
+  "algoritmo": "Spacer",
+  "tiempo": 31.178,
+  "iter": 14,
+  "conj": 264,
+  "atomos": 528,
+  "verificado": true
+ }
+]

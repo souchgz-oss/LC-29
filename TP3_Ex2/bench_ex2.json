@@ -1,0 +1,660 @@
+[
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 4,
+  "res": "sat",
+  "tiempo": 0.87,
+  "validada": true
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 6,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 8,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 10,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 12,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 4,
+  "res": "unsat",
+  "tiempo": 0.06
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 6,
+  "res": "unsat",
+  "tiempo": 1.82
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 8,
+  "res": "unknown",
+  "tiempo": 30.16
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 10,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 12,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 4,
+  "res": "sat",
+  "tiempo": 0.35,
+  "validada": true
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 6,
+  "res": "sat",
+  "tiempo": 1.31,
+  "validada": true
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 8,
+  "res": "sat",
+  "tiempo": 11.89,
+  "validada": true
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 10,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 12,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 4,
+  "res": "unsat",
+  "tiempo": 0.12
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 6,
+  "res": "unsat",
+  "tiempo": 0.45
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 8,
+  "res": "unsat",
+  "tiempo": 2.42
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 10,
+  "res": "unsat",
+  "tiempo": 16.0
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 12,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "BitVec",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 4,
+  "res": "sat",
+  "tiempo": 0.61,
+  "validada": true
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 6,
+  "res": "sat",
+  "tiempo": 3.82,
+  "validada": true
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 8,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 10,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 12,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 4,
+  "res": "unsat",
+  "tiempo": 0.13
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 6,
+  "res": "unsat",
+  "tiempo": 0.23
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 8,
+  "res": "unsat",
+  "tiempo": 0.39
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 10,
+  "res": "unsat",
+  "tiempo": 1.19
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 12,
+  "res": "unsat",
+  "tiempo": 6.27
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 16,
+  "res": "unknown",
+  "tiempo": 30.01
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 4,
+  "res": "sat",
+  "tiempo": 0.38,
+  "validada": true
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 6,
+  "res": "sat",
+  "tiempo": 0.76,
+  "validada": true
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 8,
+  "res": "sat",
+  "tiempo": 2.93,
+  "validada": true
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 10,
+  "res": "sat",
+  "tiempo": 22.4,
+  "validada": true
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 12,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 4,
+  "res": "unsat",
+  "tiempo": 0.14
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 6,
+  "res": "unsat",
+  "tiempo": 0.42
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 8,
+  "res": "unsat",
+  "tiempo": 1.65
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 10,
+  "res": "unsat",
+  "tiempo": 10.9
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 12,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 4,
+  "res": "sat",
+  "tiempo": 0.91,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 6,
+  "res": "sat",
+  "tiempo": 1.27,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 8,
+  "res": "sat",
+  "tiempo": 2.58,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 10,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 12,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 4,
+  "res": "unsat",
+  "tiempo": 0.11
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 6,
+  "res": "unsat",
+  "tiempo": 0.18
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 8,
+  "res": "unsat",
+  "tiempo": 0.44
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 10,
+  "res": "unsat",
+  "tiempo": 0.9
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 12,
+  "res": "unsat",
+  "tiempo": 2.88
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 16,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "post",
+  "B": "max+1",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 4,
+  "res": "sat",
+  "tiempo": 0.25,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 6,
+  "res": "sat",
+  "tiempo": 0.73,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 8,
+  "res": "sat",
+  "tiempo": 3.76,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 10,
+  "res": "sat",
+  "tiempo": 24.86,
+  "validada": true
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 12,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max",
+  "w": 24,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 4,
+  "res": "unsat",
+  "tiempo": 0.12
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 6,
+  "res": "unsat",
+  "tiempo": 0.41
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 8,
+  "res": "unsat",
+  "tiempo": 1.58
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 10,
+  "res": "unsat",
+  "tiempo": 10.59
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 12,
+  "res": "unknown",
+  "tiempo": 30.0
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 16,
+  "res": "—"
+ },
+ {
+  "codificacion": "Int + q",
+  "sentido": "pre",
+  "B": "max+1",
+  "w": 24,
+  "res": "—"
+ }
+]
